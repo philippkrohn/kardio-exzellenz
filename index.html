@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Interne Recruiting- und Marketing-Demo für das Facharztzentrum Kardiologie Angiologie Nürnberg." />
+  <meta name="theme-color" content="#0e2d38" />
+  <title>Kardio-Exzellenz · Recruiting-Demo</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+
+  <div class="demo-ribbon" role="status">
+    <span class="demo-dot" aria-hidden="true"></span>
+    Interne Konzeptdemo · keine offizielle Website der Praxis
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Kardio-Exzellenz Startseite">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="img">
+            <path d="M10 34h10l5-13 8 27 7-18 5 4h9" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M32 55C17 47 8 38 8 25 8 15 14 9 23 9c5 0 8 2 9 6 2-4 5-6 10-6 9 0 14 7 14 16 0 13-9 22-24 30Z" fill="none" stroke="currentColor" stroke-width="2.5" opacity=".55"/>
+          </svg>
+        </span>
+        <span>
+          <strong>Facharztzentrum</strong>
+          <small>Kardiologie · Angiologie · Nürnberg</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Hauptnavigation">
+        <a href="#rollen">Offene Stellen</a>
+        <a href="#arbeitgeber">Arbeiten bei uns</a>
+        <a href="#standorte">Standorte</a>
+        <a href="#bewerbung">Bewerbung</a>
+      </nav>
+
+      <div class="mode-switch" aria-label="Ansicht wechseln">
+        <button class="mode-btn is-active" data-mode="career" aria-pressed="true">Karriere erleben</button>
+        <button class="mode-btn" data-mode="strategy" aria-pressed="false">Strategie verstehen</button>
+      </div>
+
+      <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Navigation öffnen">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation">
+      <a href="#rollen">Offene Stellen</a>
+      <a href="#arbeitgeber">Arbeiten bei uns</a>
+      <a href="#standorte">Standorte</a>
+      <a href="#bewerbung">Bewerbung</a>
+      <button class="mobile-strategy-link" data-switch-to="strategy">Strategie ansehen</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div id="career-view" class="view is-active" data-view="career">
+      <section class="hero section-shell">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Karriere im Facharztzentrum</p>
+            <h1>Präzision für Herzen.<br><span>Ein Arbeitsplatz für Menschen mit Anspruch.</span></h1>
+            <p class="hero-lead">
+              Moderne kardiologische Medizin braucht fachliche Exzellenz, klare Abläufe und ein Team, das sich aufeinander verlassen kann. Genau dafür schaffen wir die passenden Strukturen.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#rollen">Offene Stellen entdecken</a>
+              <button class="button button-secondary" data-open-application>Unverbindlich kennenlernen</button>
+            </div>
+            <dl class="hero-facts" aria-label="Arbeitgeber-Fakten">
+              <div><dt>2</dt><dd>zentrale Standorte</dd></div>
+              <div><dt>100+</dt><dd>Jahre Praxisgeschichte</dd></div>
+              <div><dt>3</dt><dd>aktuelle Einstiegsmöglichkeiten</dd></div>
+            </dl>
+          </div>
+
+          <div class="hero-visual reveal" aria-label="Illustration eines modernen kardiologischen Arbeitsumfelds">
+            <img src="assets/hero-clinic.svg" alt="Stilisierte Darstellung eines kardiologischen Teams in einer modern organisierten Praxis" />
+            <div class="floating-card floating-card-top">
+              <span class="mini-icon">◎</span>
+              <div><strong>Medizinische Exzellenz</strong><small>Diagnostik, Studien, Entwicklung</small></div>
+            </div>
+            <div class="floating-card floating-card-bottom">
+              <span class="pulse-icon" aria-hidden="true"></span>
+              <div><strong>Verlässlich organisiert</strong><small>Klare Rollen, planbare Abläufe</small></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Arbeitgeberversprechen">
+        <div class="container trust-grid">
+          <div><span>01</span><strong>Fachlich anspruchsvoll</strong><small>Moderne Kardiologie und Angiologie</small></div>
+          <div><span>02</span><strong>Strukturiert im Alltag</strong><small>Verantwortlichkeiten mit Klarheit</small></div>
+          <div><span>03</span><strong>Menschlich im Team</strong><small>Wertschätzung und Zusammenarbeit</small></div>
+          <div><span>04</span><strong>Mit Perspektive</strong><small>Fortbildung und Entwicklung</small></div>
+        </div>
+      </section>
+
+      <section class="section roles-section" id="rollen">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">Aktuelle Möglichkeiten</p>
+              <h2>Wo passt Ihre Erfahrung zu uns?</h2>
+            </div>
+            <p>Wählen Sie eine Rolle und sehen Sie auf einen Blick, was Aufgabe, Umfeld und Perspektive auszeichnet.</p>
+          </div>
+
+          <div class="role-layout reveal">
+            <div class="role-tabs" role="tablist" aria-label="Offene Stellen">
+              <button role="tab" aria-selected="true" class="role-tab is-active" data-role="mfa">
+                <span class="role-tab-kicker">Ausbildung</span>
+                <strong>Medizinische Fachangestellte</strong>
+                <small>Ausbildungsstart nach Vereinbarung</small>
+              </button>
+              <button role="tab" aria-selected="false" class="role-tab" data-role="study">
+                <span class="role-tab-kicker">Teilzeit · 15 Std./Woche</span>
+                <strong>Study Nurse / Studienassistenz</strong>
+                <small>Zum nächstmöglichen Zeitpunkt</small>
+              </button>
+              <button role="tab" aria-selected="false" class="role-tab" data-role="doctor">
+                <span class="role-tab-kicker">Flexibel · ärztlich</span>
+                <strong>Vertretungsarzt Kardiologie</strong>
+                <small>Perspektive ab Q3 2026</small>
+              </button>
+            </div>
+
+            <article class="role-detail" aria-live="polite">
+              <div class="role-detail-head">
+                <div>
+                  <span class="status-pill" id="role-status">Ausbildung</span>
+                  <h3 id="role-title">Auszubildende/r zur/zum medizinischen Fachangestellten (m/w/d)</h3>
+                </div>
+                <span class="salary-chip" id="role-salary">Vergütung: Platzhalter · nach Ausbildungsjahr</span>
+              </div>
+              <p class="role-summary" id="role-summary">Ein fundierter Einstieg in eine moderne Facharztpraxis mit abwechslungsreicher Diagnostik, klarer Einarbeitung und langfristiger Perspektive.</p>
+
+              <div class="role-columns">
+                <div>
+                  <h4>Das erwartet Sie</h4>
+                  <ul class="check-list" id="role-tasks"></ul>
+                </div>
+                <div>
+                  <h4>Das bieten wir</h4>
+                  <ul class="check-list" id="role-benefits"></ul>
+                </div>
+              </div>
+
+              <div class="role-actions">
+                <button class="button button-primary" data-open-application>In 60 Sekunden Interesse zeigen</button>
+                <a class="text-link" href="mailto:sekretariat@nuernberg-kardiologie.de">Klassische Bewerbung per E-Mail <span>↗</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section soft-bg" id="arbeitgeber">
+        <div class="container">
+          <div class="section-heading centered reveal">
+            <p class="eyebrow">Unser Arbeitsversprechen</p>
+            <h2>Exzellenz entsteht dort, wo gute Medizin gut organisiert ist.</h2>
+            <p>Unsere Arbeit verbindet fachliche Tiefe mit verlässlichen Strukturen. Das schafft Sicherheit für Patientinnen und Patienten und ein professionelles Umfeld für das Team.</p>
+          </div>
+
+          <div class="promise-grid">
+            <article class="promise-card reveal">
+              <span class="card-index">01</span>
+              <div class="promise-icon">✦</div>
+              <h3>Medizin mit fachlicher Tiefe</h3>
+              <p>Herz-CT, Herz-MRT, Herzkatheter, Studien und ein breites diagnostisches Spektrum eröffnen anspruchsvolle Aufgaben und Entwicklungsmöglichkeiten.</p>
+            </article>
+            <article class="promise-card reveal">
+              <span class="card-index">02</span>
+              <div class="promise-icon">⌘</div>
+              <h3>Organisation, die entlastet</h3>
+              <p>Klare Zuständigkeiten, Verwaltungsunterstützung und telefonische Entlastung schaffen mehr Raum für die medizinische Arbeit.</p>
+            </article>
+            <article class="promise-card reveal">
+              <span class="card-index">03</span>
+              <div class="promise-icon">↗</div>
+              <h3>Entwicklung mit Perspektive</h3>
+              <p>Regelmäßige Fortbildungen, strukturierte Einarbeitung und die Möglichkeit, Verantwortung zu übernehmen, fördern langfristige Zusammenarbeit.</p>
+            </article>
+            <article class="promise-card reveal">
+              <span class="card-index">04</span>
+              <div class="promise-icon">◌</div>
+              <h3>Planbarkeit im Alltag</h3>
+              <p>Flexible Arbeitsgestaltung im Team und – je nach Rolle – planbare Zeiten ohne Nacht- und Wochenenddienste unterstützen ein verlässliches Arbeitsleben.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section day-section">
+        <div class="container day-grid">
+          <div class="day-copy reveal">
+            <p class="eyebrow">Ein Arbeitstag als Beispiel</p>
+            <h2>Struktur schafft Raum für gute Medizin.</h2>
+            <p>Die genaue Ausgestaltung hängt von Rolle, Standort und Beschäftigungsumfang ab. Der Ablauf zeigt, wie medizinische Aufgaben, Zusammenarbeit und Organisation ineinandergreifen können.</p>
+            <button class="button button-secondary" data-open-application>Fragen zum Arbeitsalltag stellen</button>
+          </div>
+          <div class="timeline reveal" aria-label="Beispielhafter Tagesablauf">
+            <div class="timeline-item"><span>07:30</span><div><strong>Gemeinsamer Start</strong><p>Übergabe, Tagesplanung und klare Prioritäten.</p></div></div>
+            <div class="timeline-item"><span>08:00</span><div><strong>Diagnostik & Betreuung</strong><p>Patientenorientierte Abläufe mit moderner Technik.</p></div></div>
+            <div class="timeline-item"><span>11:30</span><div><strong>Abstimmung im Team</strong><p>Kurze Wege zwischen Medizin, Assistenz und Organisation.</p></div></div>
+            <div class="timeline-item"><span>13:30</span><div><strong>Vertiefung & Entwicklung</strong><p>Studienarbeit, Spezialdiagnostik oder Fortbildungsanteile.</p></div></div>
+            <div class="timeline-item"><span>16:30</span><div><strong>Sauberer Abschluss</strong><p>Dokumentation, Übergabe und Vorbereitung des Folgetags.</p></div></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section locations-section" id="standorte">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div>
+              <p class="eyebrow">Mitten in Nürnberg</p>
+              <h2>Zwei Standorte. Kurze Wege. Gute Erreichbarkeit.</h2>
+            </div>
+            <p>Beide Praxen liegen zentral und sind mit öffentlichen Verkehrsmitteln sowie über nahegelegene Parkhäuser erreichbar.</p>
+          </div>
+
+          <div class="location-grid">
+            <article class="location-card reveal">
+              <div class="location-art location-art-one" aria-hidden="true">
+                <img src="assets/location-koenigstrasse.svg" alt="" />
+                <span class="map-pin">K</span>
+              </div>
+              <div class="location-body">
+                <span class="location-label">Hauptpraxis</span>
+                <h3>Königstraße 39</h3>
+                <p>Direkt in der Nürnberger Innenstadt, nahe Hauptbahnhof und Lorenzkirche.</p>
+                <div class="location-tags"><span>U-Bahn</span><span>Parkhäuser</span><span>Innenstadt</span></div>
+              </div>
+            </article>
+            <article class="location-card reveal">
+              <div class="location-art location-art-two" aria-hidden="true">
+                <img src="assets/location-schickenhof.svg" alt="" />
+                <span class="map-pin">S</span>
+              </div>
+              <div class="location-body">
+                <span class="location-label">Zweiter Standort</span>
+                <h3>Schickenhof 6</h3>
+                <p>In den Sebalder Höfen, gut erreichbar über Rathenauplatz und Parkhaus.</p>
+                <div class="location-tags"><span>U-Bahn</span><span>Parkhaus</span><span>Zentral</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section application-section" id="bewerbung">
+        <div class="container application-panel reveal">
+          <div>
+            <p class="eyebrow light">Einfach ins Gespräch kommen</p>
+            <h2>Eine gute Bewerbung darf unkompliziert beginnen.</h2>
+            <p>Zeigen Sie zunächst kurz Ihr Interesse. Lebenslauf und Unterlagen können direkt mitgeschickt oder später ergänzt werden.</p>
+          </div>
+          <div class="application-options">
+            <button data-open-application><span>01</span><div><strong>60-Sekunden-Kontakt</strong><small>Kurzes Formular, keine Unterlagen nötig</small></div><b>→</b></button>
+            <a href="mailto:sekretariat@nuernberg-kardiologie.de"><span>02</span><div><strong>Bewerbung per E-Mail</strong><small>Unterlagen klassisch versenden</small></div><b>↗</b></a>
+            <a href="tel:+49911209209"><span>03</span><div><strong>Telefonisch kennenlernen</strong><small>0911 / 209 209</small></div><b>↗</b></a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div id="strategy-view" class="view" data-view="strategy" hidden>
+      <section class="strategy-hero section-shell">
+        <div class="container strategy-hero-grid">
+          <div class="strategy-copy reveal">
+            <p class="eyebrow">Strategie hinter der Candidate Experience</p>
+            <h1>Vom Personalbedarf zur messbaren Nachfrage.</h1>
+            <p class="hero-lead">Die sichtbare Landingpage ist ein Teil des Systems. Wirkung entsteht, wenn Arbeitgeberprofil, regionale Nachfrage, Botschaften, Kanäle und Messung sauber aufeinander abgestimmt werden.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#prozess">Vorgehen ansehen</a>
+              <button class="button button-secondary" data-switch-to="career">Kandidatenansicht öffnen</button>
+            </div>
+          </div>
+          <div class="strategy-dashboard reveal">
+            <div class="dashboard-head">
+              <span>Konzeptarchitektur</span>
+              <strong>Recruiting & Praxismarketing</strong>
+            </div>
+            <div class="dashboard-orbit">
+              <div class="orbit-core"><span>Praxis</span><strong>Positionierung</strong></div>
+              <span class="orbit-node node-1">Analyse</span>
+              <span class="orbit-node node-2">Content</span>
+              <span class="orbit-node node-3">Kanäle</span>
+              <span class="orbit-node node-4">Tracking</span>
+            </div>
+            <div class="dashboard-footer"><span><i></i>Recruiting</span><span><i></i>Praxismarketing</span><span><i></i>Gemeinsame Marke</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="strategy-note">
+        <div class="container strategy-note-inner">
+          <strong>Grundsatz:</strong>
+          <p>Budgets werden erst nach Bedarf, Zielgruppe, Suchvolumen, regionalem Wettbewerb, Kampagnenziel und vorhandenen Assets belastbar eingeschätzt. Diese Demo zeigt die Entscheidungslogik, keine pauschale Budgetempfehlung.</p>
+        </div>
+      </section>
+
+      <section class="section process-section" id="prozess">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div><p class="eyebrow">Projektlogik</p><h2>Sieben Schritte bis zum belastbaren Kampagnenbetrieb.</h2></div>
+            <p>Jede Stufe liefert eine nachvollziehbare Entscheidung für die nächste. So bleibt der Prozess transparent und fachlich prüfbar.</p>
+          </div>
+
+          <div class="process-rail reveal" role="list">
+            <button class="process-step is-active" data-process="0" role="listitem"><span>01</span><strong>Betriebsanalyse</strong></button>
+            <button class="process-step" data-process="1" role="listitem"><span>02</span><strong>Bedarfsanalyse</strong></button>
+            <button class="process-step" data-process="2" role="listitem"><span>03</span><strong>Umfeldanalyse</strong></button>
+            <button class="process-step" data-process="3" role="listitem"><span>04</span><strong>Positionierung</strong></button>
+            <button class="process-step" data-process="4" role="listitem"><span>05</span><strong>Kanalarchitektur</strong></button>
+            <button class="process-step" data-process="5" role="listitem"><span>06</span><strong>Produktion & Setup</strong></button>
+            <button class="process-step" data-process="6" role="listitem"><span>07</span><strong>Optimierung</strong></button>
+          </div>
+
+          <article class="process-detail reveal" aria-live="polite">
+            <div class="process-number" id="process-number">01</div>
+            <div>
+              <span class="status-pill">Analyse</span>
+              <h3 id="process-title">Betriebsanalyse</h3>
+              <p id="process-text">Wir erfassen Leistungsprofil, Organisationsstruktur, Standorte, Team, Patientenwege, Führungsverständnis und vorhandene Kommunikationsmittel.</p>
+            </div>
+            <ul id="process-list" class="check-list"></ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section campaign-section soft-bg">
+        <div class="container">
+          <div class="section-heading centered reveal">
+            <p class="eyebrow">Zwei Ziele, zwei Kampagnenlogiken</p>
+            <h2>Recruiting und Praxismarketing werden getrennt gesteuert.</h2>
+            <p>Beide Bereiche stärken dieselbe Marke. Zielgruppen, Suchintentionen, Botschaften, Conversion-Ziele und Erfolgskennzahlen bleiben klar getrennt.</p>
+          </div>
+
+          <div class="campaign-comparison">
+            <article class="campaign-card recruiting-card reveal">
+              <div class="campaign-card-head">
+                <span class="campaign-symbol">R</span>
+                <div><small>Kampagne 01</small><h3>Recruiting</h3></div>
+              </div>
+              <p>Erreicht qualifizierte Menschen aktiv und führt sie in eine rollenbezogene Candidate Journey.</p>
+              <div class="campaign-flow">
+                <span>Fachkräfte</span><b>→</b><span>Anzeigen</span><b>→</b><span>Landingpage</span><b>→</b><span>Kontakt</span>
+              </div>
+              <ul class="plain-list">
+                <li><strong>Ziele:</strong> Bewerbungen, Rückrufwünsche, qualifizierte Kontakte</li>
+                <li><strong>Kanäle:</strong> Meta Ads, Google Search, organische Inhalte</li>
+                <li><strong>Ansprache:</strong> rollen-, motivations- und erfahrungsbezogen</li>
+                <li><strong>Messung:</strong> Kontaktquote, Qualität, Kosten je qualifiziertem Kontakt</li>
+              </ul>
+            </article>
+
+            <article class="campaign-card marketing-card reveal">
+              <div class="campaign-card-head">
+                <span class="campaign-symbol">M</span>
+                <div><small>Kampagne 02</small><h3>Praxismarketing</h3></div>
+              </div>
+              <p>Verbessert lokale Auffindbarkeit, vermittelt Expertise und stärkt Vertrauen bei Patientinnen und Patienten.</p>
+              <div class="campaign-flow">
+                <span>Bedarf</span><b>→</b><span>Suche</span><b>→</b><span>Leistungsseite</span><b>→</b><span>Termin</span>
+              </div>
+              <ul class="plain-list">
+                <li><strong>Ziele:</strong> lokale Sichtbarkeit, qualifizierte Anfragen, Termininteresse</li>
+                <li><strong>Kanäle:</strong> Google Ads, Google Business Profile, SEO, Social Content</li>
+                <li><strong>Ansprache:</strong> leistungs-, symptom- und vertrauensbezogen</li>
+                <li><strong>Messung:</strong> Anrufe, Routen, Kontaktaktionen, relevante Suchanfragen</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section architecture-section">
+        <div class="container architecture-grid">
+          <div class="architecture-copy reveal">
+            <p class="eyebrow">Kanalarchitektur</p>
+            <h2>Jeder Kanal übernimmt eine klar definierte Aufgabe.</h2>
+            <p>Die Auswahl erfolgt anhand der tatsächlichen Zielgruppe, ihrer Such- und Mediennutzung und der Frage, ob vorhandene Nachfrage abgeholt oder neue Aufmerksamkeit aufgebaut werden soll.</p>
+            <div class="channel-tabs" role="tablist" aria-label="Kanäle">
+              <button class="channel-tab is-active" data-channel="meta">Meta Ads</button>
+              <button class="channel-tab" data-channel="search">Google Search</button>
+              <button class="channel-tab" data-channel="business">Google Business</button>
+              <button class="channel-tab" data-channel="content">Social Content</button>
+            </div>
+          </div>
+          <article class="channel-detail reveal" aria-live="polite">
+            <div class="channel-visual" id="channel-visual">
+              <span class="channel-badge">META</span>
+              <div class="mock-ad">
+                <div class="mock-ad-image"><span>Team & Arbeitsalltag</span></div>
+                <strong>Gute Medizin verdient gute Organisation.</strong>
+                <p>Entdecken Sie Ihre nächste Aufgabe in einer modernen kardiologischen Praxis in Nürnberg.</p>
+                <button>Mehr erfahren</button>
+              </div>
+            </div>
+            <div class="channel-text">
+              <span class="status-pill" id="channel-label">Aufmerksamkeit aufbauen</span>
+              <h3 id="channel-title">Meta Ads</h3>
+              <p id="channel-description">Erreichen potenzielle Bewerberinnen und Bewerber auch dann, wenn sie gerade nicht aktiv auf einer Stellenbörse suchen.</p>
+              <ul class="check-list" id="channel-list"></ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section message-section soft-bg">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div><p class="eyebrow">Ansprache & Variation</p><h2>Eine Botschaft wird systematisch in Varianten übersetzt.</h2></div>
+            <p>Die Kampagne testet nicht beliebige Motive. Jede Variante beantwortet eine konkrete Hypothese über Motivation, Hürde oder Informationsbedarf.</p>
+          </div>
+
+          <div class="message-matrix reveal">
+            <div class="matrix-head"><span>Zielgruppe</span><span>Kernmotiv</span><span>Beispielansprache</span><span>Format</span></div>
+            <div><strong>MFA-Auszubildende</strong><span>Lernen & Sicherheit</span><p>„Von Anfang an verstehen, warum jeder Handgriff zählt.“</p><em>Reel · Story · Landingpage</em></div>
+            <div><strong>Study Nurse</strong><span>Forschung & Planbarkeit</span><p>„Medizinische Forschung mit Struktur und festen Zeiten.“</p><em>Feed · Search · Detailseite</em></div>
+            <div><strong>Kardiologinnen/Kardiologen</strong><span>Fachlichkeit & Autonomie</span><p>„Anspruchsvolle Kardiologie in einem verlässlich organisierten Umfeld.“</p><em>Search · Linked Content · Direktansprache</em></div>
+            <div><strong>Patientinnen/Patienten</strong><span>Vertrauen & Erreichbarkeit</span><p>„Moderne Herzdiagnostik an zwei zentralen Nürnberger Standorten.“</p><em>Google · Maps · Leistungsseite</em></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section funnel-section">
+        <div class="container funnel-grid">
+          <div class="funnel-copy reveal">
+            <p class="eyebrow">Vom Kontakt zur Entscheidung</p>
+            <h2>Die gesamte Strecke wird gemessen, geprüft und verbessert.</h2>
+            <p>Reichweite allein zeigt keine Wirksamkeit. Entscheidend ist, ob die richtigen Menschen reagieren, die Landingpage verstehen und einen qualifizierten nächsten Schritt gehen.</p>
+            <div class="metric-legend">
+              <span><i class="dot-one"></i>Aufmerksamkeit</span>
+              <span><i class="dot-two"></i>Interesse</span>
+              <span><i class="dot-three"></i>Handlung</span>
+            </div>
+          </div>
+          <div class="funnel-chart reveal" aria-label="Schematischer Kampagnenfunnel">
+            <div class="funnel-stage stage-1"><span>01</span><strong>Sichtbarkeit</strong><small>Impressionen & relevante Suchanfragen</small></div>
+            <div class="funnel-stage stage-2"><span>02</span><strong>Interesse</strong><small>Klicks, Videoaufrufe, Profilinteraktionen</small></div>
+            <div class="funnel-stage stage-3"><span>03</span><strong>Orientierung</strong><small>Rollenansicht, Verweildauer, Standortinfos</small></div>
+            <div class="funnel-stage stage-4"><span>04</span><strong>Kontakt</strong><small>Formular, E-Mail, Anruf, Rückrufwunsch</small></div>
+            <div class="funnel-stage stage-5"><span>05</span><strong>Qualität</strong><small>Passung, Gespräch, Bewerbung, Termin</small></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section dashboard-section soft-bg">
+        <div class="container">
+          <div class="section-heading reveal">
+            <div><p class="eyebrow">Reporting & Qualitätskontrolle</p><h2>Übersichtlich für Entscheider. Detailliert genug für Optimierung.</h2></div>
+            <p>Das Reporting verbindet Kampagnendaten mit qualitativen Rückmeldungen aus Praxis, Bewerbungsprozess und Patientenkommunikation.</p>
+          </div>
+
+          <div class="kpi-dashboard reveal">
+            <div class="kpi-card"><small>Relevante Reichweite</small><strong>Beispielwert</strong><span class="trend up">↗ Entwicklung</span></div>
+            <div class="kpi-card"><small>Qualifizierte Kontakte</small><strong>Beispielwert</strong><span class="trend neutral">→ nach Definition</span></div>
+            <div class="kpi-card"><small>Kosten je Kontakt</small><strong>Beispielwert</strong><span class="trend neutral">→ kontextabhängig</span></div>
+            <div class="kpi-card"><small>Google-Interaktionen</small><strong>Beispielwert</strong><span class="trend up">↗ Routen · Anrufe</span></div>
+            <div class="chart-card">
+              <div class="chart-head"><strong>Kampagnenentwicklung</strong><span>Demo-Daten</span></div>
+              <div class="bar-chart" aria-hidden="true">
+                <i style="--h:32%"></i><i style="--h:45%"></i><i style="--h:39%"></i><i style="--h:58%"></i><i style="--h:64%"></i><i style="--h:73%"></i><i style="--h:68%"></i><i style="--h:84%"></i>
+              </div>
+              <div class="chart-axis"><span>Start</span><span>Optimierung</span><span>Skalierung</span></div>
+            </div>
+            <div class="quality-card">
+              <strong>Qualitative Prüfung</strong>
+              <ul class="check-list">
+                <li>Welche Kontakte sind fachlich passend?</li>
+                <li>Welche Fragen treten wiederholt auf?</li>
+                <li>Wo entstehen Reibung oder Abbrüche?</li>
+                <li>Welche Inhalte fehlen für eine Entscheidung?</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section project-section">
+        <div class="container">
+          <div class="section-heading centered reveal">
+            <p class="eyebrow">Beispielhafter Projektplan</p>
+            <h2>Vom ersten Workshop bis zum laufenden Betrieb.</h2>
+            <p>Der Zeitplan wird nach Umfang, Freigaben und Produktionsbedarf angepasst.</p>
+          </div>
+          <div class="project-timeline reveal">
+            <div><span>Woche 1</span><strong>Analyse & Interviews</strong><small>Bedarf, Rollen, Organisation, Ziele</small></div>
+            <div><span>Woche 2</span><strong>Positionierung & Architektur</strong><small>Botschaften, Journey, Kanäle, Messplan</small></div>
+            <div><span>Woche 3</span><strong>Foto & Video</strong><small>Produktion realer Einblicke mit Kerstin</small></div>
+            <div><span>Woche 4</span><strong>Landingpage & Setup</strong><small>Umsetzung, Anzeigen, Tracking, Prüfung</small></div>
+            <div><span>ab Woche 5</span><strong>Start & Optimierung</strong><small>Aussteuerung, Reporting, Weiterentwicklung</small></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section collaboration-section">
+        <div class="container collaboration-panel reveal">
+          <div class="collab-intro">
+            <p class="eyebrow light">Zusammenarbeit</p>
+            <h2>Strategie, Bildsprache und Auslieferung aus einem abgestimmten Prozess.</h2>
+          </div>
+          <div class="collab-grid">
+            <article><span>01</span><h3>Die Praxis</h3><p>Liefert fachliche Perspektive, reale Einblicke, Freigaben und Rückmeldung zur Kontaktqualität.</p></article>
+            <article><span>02</span><h3>Kerstin Nussbächer</h3><p>Entwickelt authentische Foto- und Videowelten, die Qualität, Menschen und Arbeitsalltag sichtbar machen.</p></article>
+            <article><span>03</span><h3>Personalakademie.de</h3><p>Verantwortet Analyse, Positionierung, Landingpage, Kampagnen, Auslieferung, Messung und Qualitätskontrolle.</p></article>
+          </div>
+          <button class="button button-light" data-switch-to="career">Die resultierende Karriereseite ansehen</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand footer-brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 64 64"><path d="M10 34h10l5-13 8 27 7-18 5 4h9" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span><strong>Kardio-Exzellenz</strong><small>Recruiting- und Marketingkonzept</small></span>
+        </a>
+        <p class="footer-disclaimer">Interne Konzeptdemo für Präsentationszwecke. Keine offizielle Website des Facharztzentrums. Formulare übertragen keine Daten. Gehaltsangaben und Kennzahlen sind als Platzhalter gekennzeichnet.</p>
+      </div>
+      <div>
+        <h3>Konzept & Kampagnen</h3>
+        <p>Personalakademie.de<br>Strategie · Landingpage · Media · Qualitätssicherung</p>
+      </div>
+      <div>
+        <h3>Foto & Video</h3>
+        <p>Kerstin Nussbächer<br>Praxisfotografie · Videografie · visuelles Storytelling</p>
+      </div>
+      <div>
+        <h3>Grundlage</h3>
+        <p>Öffentlich verfügbare Inhalte des Praxisauftritts, Stand Juni 2026. Alle weiterführenden Aussagen sind Konzeptannahmen und vor Umsetzung zu validieren.</p>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Konzeptdemo Kardio-Exzellenz</span>
+      <button data-open-privacy>Datenschutz-Hinweis der Demo</button>
+    </div>
+  </footer>
+
+  <dialog class="application-dialog" id="application-dialog">
+    <form method="dialog" class="dialog-shell" id="demo-application-form">
+      <button class="dialog-close" value="cancel" aria-label="Dialog schließen">×</button>
+      <div class="dialog-heading">
+        <span class="status-pill">Unverbindlicher Kontakt</span>
+        <h2>In 60 Sekunden Interesse zeigen</h2>
+        <p>Diese Demo überträgt keine Daten. Das Formular illustriert eine mögliche niedrigschwellige Kontaktstrecke.</p>
+      </div>
+      <label>Welche Rolle interessiert Sie?
+        <select name="role">
+          <option>Ausbildung zur/zum MFA</option>
+          <option>Study Nurse / Studienassistenz</option>
+          <option>Vertretungsarzt Kardiologie</option>
+          <option>Initiativkontakt</option>
+        </select>
+      </label>
+      <div class="form-row">
+        <label>Vorname<input name="firstName" autocomplete="given-name" placeholder="Vorname" required /></label>
+        <label>Nachname<input name="lastName" autocomplete="family-name" placeholder="Nachname" required /></label>
+      </div>
+      <div class="form-row">
+        <label>E-Mail<input type="email" name="email" autocomplete="email" placeholder="name@beispiel.de" required /></label>
+        <label>Telefon, optional<input type="tel" name="phone" autocomplete="tel" placeholder="0911 …" /></label>
+      </div>
+      <label>Was sollten wir vorab wissen?
+        <textarea name="message" rows="4" placeholder="Zum Beispiel: aktueller Stand, gewünschter Umfang oder Rückrufzeit"></textarea>
+      </label>
+      <label class="consent"><input type="checkbox" required /><span>Ich habe verstanden, dass dies eine interne Demo ist und keine Daten versendet werden.</span></label>
+      <button class="button button-primary full-width" value="default">Demo-Kontakt absenden</button>
+      <small class="form-note">In einer Live-Version würden Datenschutztext, Einwilligung, Zuständigkeit und technische Verarbeitung final abgestimmt.</small>
+    </form>
+  </dialog>
+
+  <dialog class="privacy-dialog" id="privacy-dialog">
+    <div class="dialog-shell compact-dialog">
+      <button class="dialog-close" data-close-privacy aria-label="Dialog schließen">×</button>
+      <span class="status-pill">Demo-Hinweis</span>
+      <h2>Datenschutz in dieser Konzeptseite</h2>
+      <p>Diese statische Demo setzt keine Analyse-, Werbe- oder Bewerbertracking-Dienste ein. Das Bewerbungsformular wird ausschließlich im Browser simuliert und übermittelt keine Angaben.</p>
+      <p>Vor einem realen Einsatz werden Verantwortlichkeiten, Datenschutzerklärung, Einwilligungstexte, Auftragsverarbeitung, Löschfristen, Tracking-Konzept und gegebenenfalls Consent-Management verbindlich festgelegt.</p>
+      <button class="button button-secondary" data-close-privacy>Schließen</button>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">
+    <strong>Demo erfolgreich.</strong>
+    <span>Es wurden keine Daten übertragen.</span>
+  </div>
+</body>
+</html>
